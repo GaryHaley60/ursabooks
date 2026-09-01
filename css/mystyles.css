@@ -2,12 +2,14 @@
 
 @font-face {
     font-family: "waterbrush";
-    src: local("waterbrush"),
+    src:
+        local("waterbrush"),
         url("/assets/fonts/WaterBrush-Regular.woff2") format("woff2");
 }
 
 body {
-    font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    font-family:
+        "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
         "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
     background-color: hsl(32, 96%, 91%);
     color: #000;
@@ -122,7 +124,7 @@ footer {
 }
 
 .carousel-caption {
-    top: 97%;
+    top: 100%;
     font-size: 0.8rem;
 }
 
